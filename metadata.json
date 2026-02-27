@@ -1,0 +1,5 @@
+{
+  "name": "Project KNOT",
+  "description": "Knowledge Network & Ontology Tracker - A GraphRAG observability dashboard.",
+  "requestFramePermissions": []
+}
